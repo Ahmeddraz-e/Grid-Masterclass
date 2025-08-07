@@ -1,0 +1,497 @@
+        *,
+        *::after,
+        *::before {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            font-size: 10px;
+            overflow-x: hidden;
+            width: 100%;
+        }
+        
+        body {
+            overflow-x: hidden;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: "Open Sans", sans-serif;
+        }
+        
+        button {
+            border: none;
+            background-color: transparent;
+        }
+        
+        p {
+            font-family: "Open Sans", sans-serif;
+            font-weight: 400;
+            color: #555; /* غمّق بدل #9fa3a7 */
+            line-height: 2.6rem;
+            font-size: 1.4rem;
+            }
+
+            h1, h2, h3, h4, a {
+            font-family: "Arvo", sans-serif;
+            font-weight: 400;
+            }
+
+            h2 {
+            font-size: 2.2rem;
+            line-height: 3.2rem;
+            }
+
+            h1, h2, h3, h4 {
+            color: #222; /* أو #333 */
+            }
+
+            a {
+            font-family: "Open Sans", sans-serif;
+            color: #0077aa; /* بديل واضح لتباين مناسب */
+            line-height: 2.6rem;
+            font-weight: 700;
+            text-transform: capitalize;
+            }
+
+            span {
+            font-family: "Montserrat", sans-serif;
+            font-weight: 700;
+            color: #555; /* بديل لتباين واضح */
+            font-size: 1.2rem;
+            text-transform: capitalize;
+            letter-spacing: 2px;
+            line-height: 2rem;
+            }
+
+        /* ===== MAIN GRID CONTAINER ===== */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-template-rows: 1fr 1fr 1fr 0.5fr;
+            min-height: 100vh;
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            grid-template-areas:
+                "iphone6 iphone6 iphone6 iphone6 iphone6 iphone6 learn-more learn-more learn-more learn-more learn-more learn-more"
+                "keyboard keyboard keyboard screen screen screen screen screen screen cloude cloude cloude"
+                "games games games beast_choice beast_choice beast_choice beast_choice beast_choice beast_choice cloude cloude cloude"
+                "connect_twitter connect_twitter connect_twitter popular popular popular vision vision vision vision vision vision";
+        }
+
+        /* ===== IPHONE6 SECTION ===== */
+        .iphone6 {
+            grid-area: iphone6;
+            display: flex;
+            justify-content: space-around;
+            padding: 0 4rem;
+            align-items: center;
+        }
+        
+        .iphone6 .iphone6-info {
+            width: 32%;
+        }
+        
+        .iphone6 .iphone6-info h2 {
+            font-size: 2.2rem;
+            line-height: 3.2rem;
+            margin: 1rem 0 2rem;
+        }
+        
+        .iphone6 .iphone6-info p {
+            color: #9fa3a7;
+            font-size: 1.4rem;
+            line-height: 2.6rem;
+        }
+        
+        .iphone6 .iphone-img {
+            width: 33%;
+            height: 106%;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 2rem;
+        }
+        
+        .iphone6 .iphone-img img {
+            width: 100%;
+            max-width: 280px;
+            height: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+        /* ===== LEARN MORE SECTION ===== */
+        .learn-more {
+            grid-area: learn-more;
+            background-color: #f7f8f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+        
+        .learn-more h1 {
+            margin: 2rem 0 1rem;
+            font-size: 4.8rem;
+            line-height: 6rem;
+            max-width: 55rem;
+        }
+        
+        .learn-more a {
+            font-weight: 400;
+            font-size: 1.4rem;
+        }
+
+        /* ===== KEYBOARD SECTION ===== */
+        .keyboard {
+            background-color: #f05638;
+            grid-area: keyboard;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+        
+        .keyboard h2 {
+            color: #fffbfb;
+            margin-top: 1rem;
+            max-width: 23rem;
+            font-weight: bold;
+        }
+        
+        .keyboard a {
+            color: #ffc80a;
+            text-decoration: none;
+            margin-top: 2rem;
+            letter-spacing: 0.24rem;
+            line-height: 2.6rem;
+            font-size: 1.2rem;
+        }
+        
+        .keyboard a i {
+            color: #ffc80a;
+            font-size: 1rem;
+            font-weight: 700;
+        }
+        
+        .keyboard img {
+            width: 31.9rem;
+            max-width: 100%;
+        }
+
+        /* ===== SCREEN SECTION ===== */
+        .screen {
+            grid-area: screen;
+            display: flex;
+            padding: 6.8rem 6rem 0;
+            justify-content: space-around;
+            overflow: hidden;
+        }
+        
+        .screen .heading {
+            display: flex;
+            flex-direction: column;
+            width: 40%;
+            
+        }
+        
+        .screen .screen-heading {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .screen .screen-heading span {
+            letter-spacing: 0.2rem;
+        }
+        
+        .screen .screen-heading h2 {
+            margin: 1rem 0 0.26rem;
+            max-width: 18rem;
+        }
+        
+        .screen .heading-img {
+            margin-top: 4.8rem;
+            width: 160%;
+            margin-left: -105%;
+        }
+        
+        .screen img {
+            width: 100%;
+            display: block;
+        }
+        
+        .screen .screen-title {
+            width: 47%;
+        }
+        
+        .screen .screen-title a {
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            letter-spacing: 0.24rem;
+        }
+        
+        .linkk {
+            margin-top: 20px;
+        }
+
+        /* ===== GAMES SECTION ===== */
+        .games {
+            background-color: #f7f8f9;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            grid-area: games;
+        }
+        
+        .games h2 {
+            margin: 1rem 0 2rem;
+        }
+        
+        .games .games_img {
+            position: relative;
+            left: -7%;
+        }
+        
+        .games img {
+            width: 24.8rem;
+            display: block;
+        }
+        
+        .games a {
+            font-size: 1.2rem;
+            letter-spacing: 0.24rem;
+            text-decoration: none;
+        }
+
+        /* ===== BEAST CHOICE SECTION ===== */
+        .beast_choice {
+            text-align: center;
+            color: #fff;
+            grid-area: beast_choice;
+            position: relative;
+            background-color: #93b6b7;
+            overflow: hidden;
+        }
+        
+        .beast_choice span {
+            top: 2rem;
+            left: 3rem;
+            position: absolute;
+            background-color: #fa684f;
+            color: #fff;
+            font-size: 0.8rem;
+            padding: 0.8rem 1rem;
+            border-radius: 0.5rem;
+            letter-spacing: 0.2rem;
+            line-height: 0.2rem;
+        }
+        
+        .beast_choice .best_img {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-image: url(img/UX.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: 50% 100%;
+            background-size: 80%;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .beast_choice h2 {
+            margin: auto;
+            max-width: 28rem;
+            padding: 3.1rem 0;
+            font-weight: 700;
+            color: #fff;
+            z-index: 2;
+            position: relative;
+        }
+        
+        .beast_choice img {
+            position: relative;
+            left: -12%;
+            width: 90%;
+            z-index: 1;
+        }
+
+        /* ===== CLOUD SECTION ===== */
+        .cloude {
+            overflow: hidden;
+            padding-top: 90px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            background-color: #8f76bc;
+            grid-area: cloude;
+        }
+        
+        .cloude .cloude-circle {
+            background-color: #8166b0;
+            width: 37.3rem;
+            height: 37.3rem;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .cloude .cloude-icon {
+            padding: 0.5rem 1.3rem;
+            background-color: #8b72b6;
+            border-radius: 6rem;
+        }
+        
+        .cloude i {
+            color: #ffc80a;
+            font-weight: 700;
+            font-size: 1rem;
+            padding-right: 0.4rem;
+        }
+        
+        .cloude .cloude-icon span {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 0.24rem;
+        }
+        
+        .cloude img {
+            padding-top: 2rem;
+            width: 65%;
+        }
+        
+        .cloude span {
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 0.2rem;
+        }
+        
+        .cloude .icloud_desc h2 {
+            margin: 2rem 0 1rem;
+            color: #fff;
+            font-weight: 700;
+            font-size: 3.2rem;
+        }
+        
+        .cloude .icloud_desc p {
+            color: #fff;
+            width: 76%;
+            margin: auto;
+        }
+        
+        .cloude a {
+            font-size: 1.2rem;
+            margin-top: 20px;
+            padding: 1.4rem 2.8rem;
+            text-transform: uppercase;
+            text-decoration: none;
+            background-color: #ffc80a;
+            color: #000;
+            border-radius: 100vh;
+            letter-spacing: 0.24rem;
+        }
+
+        /* ===== CONNECT TWITTER SECTION ===== */
+        .connect-twitter {
+            grid-area: connect_twitter;
+            background-color: #38d5f4;
+            display: flex;
+            justify-content: center;
+            overflow: hidden;
+            align-items: center;
+        }
+        
+        .connect-twitter .connect_circle {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            width: 24rem;
+            height: 24rem;
+            border-radius: 50%;
+            background-color: #35cfed;
+            text-align: center;
+            top: 0;
+        }
+        
+        .connect-twitter img {
+            width: 4.2rem;
+        }
+        
+        .connect-twitter h2 {
+            color: #fff;
+            margin: 1rem 0;
+            width: 60%;
+        }
+
+        /* ===== POPULAR SECTION ===== */
+        .popular {
+            grid-area: popular;
+            background-color: #f7f8f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+        
+        .popular span {
+            background-color: #7bc424;
+            font-size: 0.8rem;
+            color: #fff;
+            text-transform: uppercase;
+            padding: 0.1rem 1rem;
+            border-radius: 0.5rem;
+            letter-spacing: 0.2rem;
+        }
+        
+        .popular h2 {
+            margin: 1rem;
+            width: 100%;
+        }
+
+        /* ===== VISION SECTION ===== */
+        .vision {
+            display: flex;
+            justify-content: space-evenly;
+            grid-area: vision;
+            background-color: #2c2c2c;
+            align-items: center;
+        }
+        
+        .vision .tv_img {
+            width: 29%;
+            height: 100%;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 2rem;
+        }
+        
+        .vision img {
+            width: 100%;
+            max-width: 220px;
+            height: auto;
+            display: block;
+            object-fit: contain;
+        }
+        
+        .vision h2 {
+            width: 30%;
+            color: #fff;
+        }
